@@ -1,0 +1,18 @@
+-- // Servicios
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+
+-- // Variables locales
+local LocalPlayer = Players.LocalPlayer
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+
+local HappyScript = {} -- Tabla para organizar las funciones y variables del script
+
+-- // Configuración del GUI
+HappyScript.WindowName = "Happy Script"
+HappyScript.ButtonColor = Color3.fromRGB(50, 205, 50) -- Verde lima
+HappyScript.TextColor = Color3.fromRGB(0, 0, 0) -- Negro
+HappyScript.Font = Enum.Font.SourceSansBold
+
+-- // Variables para la funcionalid
